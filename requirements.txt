@@ -1,0 +1,15 @@
+streamlit
+pandas
+numpy
+plotly
+sidrapy
+geopandas
+folium
+matplotlib
+langchain
+langchain-community
+langchain-openai
+openai
+pypdf
+python-dotenv
+faiss-cpu

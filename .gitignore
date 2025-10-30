@@ -1,0 +1,11 @@
+.venv/
+
+**/.venv/
+
+nepe_crime.py
+
+.streamlit/
+
+
+__pycache__/
+
